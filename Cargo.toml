@@ -3,7 +3,19 @@ name = "rs-x2sheets"
 version = "0.1.0"
 edition = "2024"
 
+description = "Prints the names of the sheets of the book."
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-x2sheets"
+homepage = "https://github.com/takanoriyanagitani/rs-x2sheets"
+documentation = "https://docs.rs/rs-x2sheets/latest"
+keywords = ["xlsx", "sheet", "wasi"]
+
 exclude = [
+    "rs-x2sheets.wasm",
+    "opt.wasm",
+    "geninput.py",
+    "sample.d/input1.xlsx",
+    "sample.d/input2.xlsx",
 ]
 
 [lints.rust]
